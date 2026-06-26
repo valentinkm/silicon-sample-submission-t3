@@ -1,0 +1,47 @@
+{
+  "upload_type": "software",
+  "title": "Silicon Sample Benchmark — Tier 3 (direct effect forecast) submission (team vkriegmair)",
+  "version": "1.0-t3",
+  "language": "eng",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Kriegmair, Valentin",
+      "affiliation": "Max Planck Institute for Human Development, Berlin, Germany",
+      "orcid": "0009-0000-9214-3233"
+    }
+  ],
+  "description": "<p>Tier&nbsp;3 (direct effect forecast) submission to the <a href=\"https://janpfander.github.io/llm_predictions_megastudy/\">Silicon Sample Benchmark</a> (team <code>vkriegmair</code>).</p><p>For each of the 16 intervention messages, an open-weight language model (<code>meta-llama/Llama-3.3-70B-Instruct</code>) <strong>directly forecasts the average treatment effect (ATE)</strong> on each of the 13 preregistered outcomes &mdash; the treatment-group mean minus the control-group mean, in native outcome units &mdash; <strong>without simulating individual respondents or estimating cell means</strong>. Each ATE is an ensemble of 30 group-level forecasts, reported per outcome as a point ATE plus a 95% interval expressing uncertainty about the effect. Coverage: 208 rows (16 interventions &times; 13 outcomes), no control row (the ATE is already the contrast against control).</p><p>This record archives the prediction file, the generation code, and the method registration form. <strong>Blinded:</strong> no human outcome data informed the method; the human data did not exist at design time.</p>",
+  "keywords": [
+    "Silicon Sample Benchmark",
+    "silicon sampling",
+    "large language models",
+    "computational social science",
+    "survey methodology",
+    "public opinion",
+    "climate communication",
+    "treatment effect prediction"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://janpfander.github.io/llm_predictions_megastudy/",
+      "relation": "isPartOf",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://janpfander.github.io/llm_predictions_megastudy/amendment_preregistration.html",
+      "relation": "references",
+      "scheme": "url",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/valentinkm/silicon-sample-submission-t3/tree/v1.0-t3",
+      "relation": "isCompiledBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Team vkriegmair, one of three per-tier entries (Tier 1 / Tier 2 / Tier 3), each deposited from its own repository. Disclosure class A (fully public)."
+}

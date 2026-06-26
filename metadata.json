@@ -1,0 +1,27 @@
+{
+  "team_id": "vkriegmair",
+  "team_name": "Valentin Kriegmair",
+  "contact": "kriegmair@mpib-berlin.mpg.de",
+  "tier": 3,
+  "entry": "primary",
+  "approach_family": "direct effect forecast, single model",
+  "models": [
+    "meta-llama/Llama-3.3-70B-Instruct"
+  ],
+  "code_repository": "https://github.com/valentinkm/silicon-sample-submission-t3",
+  "code_doi": null,
+  "disclosure_class": "A",
+  "escrow_doi": null,
+  "zenodo_doi": null,
+  "prediction_files": [
+    {
+      "file": "predictions/vkriegmair_T3_primary_v1.csv",
+      "sha256": "1fa5db97fa901f5392dcdf75953840c400fe33b3c3d16fd190aa45b26fac8230"
+    }
+  ],
+  "coverage": {
+    "interventions": 16,
+    "outcomes": 13
+  },
+  "blinding_attestation": true
+}
